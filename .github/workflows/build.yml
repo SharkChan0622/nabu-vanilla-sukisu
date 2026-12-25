@@ -14,11 +14,10 @@ jobs:
       - name: Build
         uses: dabao1955/kernel_build_action@main
         with:
-          kernel-url: https://github.com/LineageOS/android_kernel_xiaomi_sm8150
+          kernel-url: https://github.com/SharkChan0622/android_kernel_xiaomi_sm8150
           kernel-branch: lineage-24.0
           depth: 1
-          config: vendor/sm8150-perf_defconfig
-          merge-configs: '["arch/arm64/configs/vendor/xiaomi/sm8150-common.config","arch/arm64/configs/vendor/xiaomi/nabu.config"]'
+          config: vendor/xiaomi/nabu-merged_defconfig
           arch: arm64
           android-version: 12
           aosp-clang: false
