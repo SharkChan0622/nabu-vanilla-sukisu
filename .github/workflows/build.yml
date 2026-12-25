@@ -1,0 +1,33 @@
+name: Build LineageOS24 nabu - SukiSU-Nova vanilla
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    name: Build Kernel
+    runs-on: ubuntu-22.04
+    steps:
+      - name: Build
+        uses: dabao1955/kernel_build_action@main
+        with:
+          kernel-url: https://github.com/LineageOS/android_kernel_xiaomi_sm8150
+          kernel-branch: lineage-24.0
+          depth: 1
+          config: vendor/sm8150-perf_defconfig
+          merge-configs: '["arch/arm64/configs/vendor/xiaomi/sm8150-common.config","arch/arm64/configs/vendor/xiaomi/nabu.config"]'
+          arch: arm64
+          android-version: 17
+          aosp-clang: true
+          aosp-clang-version: r596125
+          aosp-gcc: true
+          ksu: true
+          ksu-version: builtin
+          ksu-other: true
+          ksu-url: https://github.com/SukiSU-Ultra/SukiSU-Ultra
+          anykernel3: true
+          ccache: true
+          release: false
