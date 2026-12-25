@@ -22,7 +22,8 @@ jobs:
           arch: arm64
           android-version: 12
           aosp-clang: false
-          other-clang-url: https://android.googlesource.com/platform/prebuilts/clang/host/linux-x86/+archive/refs/heads/android17-release/clang-r596125.tar.gz\n          other-clang-branch: main
+          other-clang-url: https://android.googlesource.com/platform/prebuilts/clang/host/linux-x86/+archive/refs/heads/android17-release/clang-r596125.tar.gz
+          other-clang-branch: main
           aosp-gcc: true
           ksu: true
           ksu-version: builtin
