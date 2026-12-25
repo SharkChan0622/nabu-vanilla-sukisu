@@ -20,7 +20,7 @@ jobs:
           config: vendor/sm8150-perf_defconfig
           merge-configs: '["arch/arm64/configs/vendor/xiaomi/sm8150-common.config","arch/arm64/configs/vendor/xiaomi/nabu.config"]'
           arch: arm64
-          android-version: 17
+          android-version: 12
           aosp-clang: true
           aosp-clang-version: r596125
           aosp-gcc: true
